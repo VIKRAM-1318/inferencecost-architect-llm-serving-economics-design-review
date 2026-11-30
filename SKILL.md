@@ -1,3 +1,4 @@
+---
 id: inferencecost-architect-llm-serving-economics-v1
 name: "InferenceCost Architect — LLM Cost Review"
 category: llm-ops
@@ -78,7 +79,7 @@ Daily hosted cost is $2.50 for input plus $2.00 for output, $4.50 per day, or $1
 ## How this rework changed the skill
 
 - Senior rework (see CHANGELOG.md and REWORK-NOTES.md): a plain-English one-line promise, a named buyer, a concrete fictional sample input, and an explicit limits section were added at the top.
-- The core workflow below is unchanged from the live version — same mission, same steps, same verdicts, same slug, same slug.
+- The core workflow below is unchanged from the live version — same mission, same steps, same verdicts, same slug.
 - No uses, reviews, or results are claimed. All sample numbers are fictional and labelled as such.
 
 ## Overview
