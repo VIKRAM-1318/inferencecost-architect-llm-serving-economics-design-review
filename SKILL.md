@@ -30,7 +30,7 @@ Know what your LLM will cost per month before you ship it — hosted vs self-hos
 
 **Agensi:** https://agensi.io/skills/inferencecost-architect-llm-cost-review.
 
-**GitHub:** [https://github.com/VIKRAM-1318/inferencecost-architect-llm-cost-review](https://github.com/VIKRAM-1318/inferencecost-architect-llm-cost-review) — public repo with the skill's README and sample output.
+**GitHub:** [https://github.com/VIKRAM-1318/inferencecost-architect-llm-serving-economics-design-review](https://github.com/VIKRAM-1318/inferencecost-architect-llm-serving-economics-design-review) — public repo with the skill's README and sample output.
 
 ## Who this is for
 
